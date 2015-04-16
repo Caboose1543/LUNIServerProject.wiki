@@ -10,6 +10,8 @@ Credits: https://github.com/mater06/LUNIServerProject/blob/master/CREDITS.md
 
 Developer's of current repository:
 
+jaller200 (Jon002) *Owner
+
 mater06
 
 Knightoffaith
