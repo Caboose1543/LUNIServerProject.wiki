@@ -6,7 +6,8 @@ LUNI Server is an effort to recreate the ability to play LEGO Universe by creati
 
 For more information, please see the [readme.md](https://github.com/jaller200/LUNIServerProject/blob/master/README.md)
 
-##Resources you’ll need (tutorials for how to use each of these given later in the document) [Links to be added]
+##Resources you’ll need
+[Links to be added]
 ###Files
 Client-Nexus 2
 Server source-Latest stable or development release, as appropriate
