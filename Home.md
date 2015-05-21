@@ -4,7 +4,7 @@ This is based off the LUNIServer SourceForge pages (http://sourceforge.net/proje
 
 This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/4.0/.
 
-Credits: https://github.com/mater06/LUNIServerProject/blob/master/CREDITS.md
+Credits: https://github.com/jaller200/LUNIServerProject/blob/master/CREDITS%20AND%20LICENSE.md
 
 ***
 
