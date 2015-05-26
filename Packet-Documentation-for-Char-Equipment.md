@@ -14,4 +14,22 @@ The last 2, sometimes 3 lines of each section are for the char's currently equip
 
 Written by CDFalcon.
 
-//NOTE: this is a "Plain English" text, a full, boring documentation is below(posted by pwjones, edited by CDFalcon). This is for the "basic minifigure" with no gear.
+_//NOTE: this is a "Plain English" text, a full, boring documentation is below(posted by pwjones, edited by CDFalcon). This is for the "basic minifigure" with no gear._
+
+**Proper Documentation**
+_//NOTE more coming soon_
+[R:0x00,L:8] - ID
+[R:0x08,L:4] - ...
+[R:0x0c,L:142] - Name of character (wstring)
+[R:0x9c,L:4] - Shirt color
+[R:0xa0,L:4] - ...
+[R:0xa4,L:4] - Pants color
+[R:0xa8,L:4] - Hair style
+[R:0xac,L:4] - Hair color
+[R:0xb0,L:8] - ...
+[R:0xb8,L:4] - Eyebrows
+[R:0xbc,L:4] - Eyes
+[R:0xc0,L:4] - Mouth
+[R:0xc2,L:6] - ...
+[R:0xc8,L:2] - Last World ID(last world visited)
+[R:0xd2,L:4] - ... 23/24/25 4f 00 00
