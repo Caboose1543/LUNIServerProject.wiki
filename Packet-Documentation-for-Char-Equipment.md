@@ -14,4 +14,4 @@ The last 2, sometimes 3 lines of each section are for the char's currently equip
 
 Written by CDFalcon.
 
-//NOTE: this is a "Plain English" text, a full, boring documentation is coming soon.
+//NOTE: this is a "Plain English" text, a full, boring documentation is below(posted by pwjones, edited by CDFalcon). This is for the "basic minifigure" with no gear.
