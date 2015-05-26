@@ -13,3 +13,5 @@ The last 2, sometimes 3 lines of each section are for the char's currently equip
 **For further instructions see here:** [Packet Documentation on CDFalcon's LUNI wiki](http://luni-wiki.wikispaces.com/Packet+Documentation)
 
 Written by CDFalcon.
+
+//NOTE: this is a "Plain English" text, a full, boring documentation is coming soon.
